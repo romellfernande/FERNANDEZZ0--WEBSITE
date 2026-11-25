@@ -59,17 +59,20 @@ header {
 
 /* HERO SECTION */
 .hero {
-    min-height: 570px;
+    min-height: 650px;
     display: flex;
     align-items: center;
     padding: 70px 10%;
-    background:
+        background-image:
         linear-gradient(
-            90deg,
-            rgba(5, 10, 20, 0.96),
-            rgba(5, 10, 20, 0.65)
+            rgba(5, 10, 20, 0.75),
+            rgba(5, 10, 20, 0.75)
         ),
-        linear-gradient(135deg, #15294a, #080d18);
+        url("imagess/champions-women.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
 .hero-content {
