@@ -183,6 +183,7 @@ section {
 
 .objective-card:hover {
     transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
 }
 
 .objective-card h3 {
@@ -214,11 +215,13 @@ section {
     border: 1px solid #263750;
     border-radius: 6px;
     transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
 }
 
 .feature-card:hover {
     border-color: #d6a928;
     transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
 }
 
 .feature-number {
@@ -280,6 +283,8 @@ footer p {
     .navbar {
         flex-direction: column;
         gap: 20px;
+        background-size: cover;
+        background-position: center;
     }
 
     .nav-links {
