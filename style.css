@@ -61,7 +61,7 @@ header {
 
 /* HERO SECTION */
 .hero {
-    min-height: 650px;
+    min-height: 1500px;
     display: flex;
     align-items: center;
     padding: 70px 10%;
@@ -70,7 +70,7 @@ header {
             rgba(5, 10, 20, 0.75),
             rgba(5, 10, 20, 0.75)
         ),
-        url("imagess/champions-women.jpg");
+        url("imagess/jenky.jpeg");
 
     background-size: cover;
     background-position: center;
