@@ -4,14 +4,14 @@ const modalSubtitle = document.getElementById("modalSubtitle");
 const modalBody = document.getElementById("modalBody");
 
 const varsityRoster = [
-    { game: "MLBB", ign: "MT.Kael", name: "J. Mendoza (BSIT)", role: "Jungler", main: "Ling / Fanny / Hayabusa", winrate: "71.4%" },
-    { game: "MLBB", ign: "MT.Vex", name: "R. Villareal (BSCE)", role: "Mid Laner", main: "Valentina / Pharsa / Yve", winrate: "68.9%" },
-    { game: "MLBB", ign: "MT.Aegis", name: "M. Dizon (BSCS)", role: "Roamer", main: "Khufra / Tigreal / Minotaur", winrate: "70.2%" },
-    { game: "MLBB", ign: "MT.Sol", name: "A. Reyes (BSA)", role: "Gold Laner", main: "Beatrix / Claude / Harith", winrate: "69.5%" },
-    { game: "Valorant", ign: "MT.Zed", name: "C. Navarro (BSME)", role: "Duelist", main: "Jett / Raze / Iso", winrate: "1.28 KD" },
-    { game: "Valorant", ign: "MT.Echo", name: "L. Bautista (BSED)", role: "Controller", main: "Omen / Clove / Brimstone", winrate: "1.14 KD" },
-    { game: "CODM", ign: "MT.Raptor", name: "D. Alcantara (BSIT)", role: "Slayer / SMG", main: "QQ9 / Switchblade X9", winrate: "1.42 KD" },
-    { game: "LoL", ign: "MT.Peak", name: "K. Soriano (BSBio)", role: "Top Laner", main: "Aatrox / K'Sante / Renekton", winrate: "66.0%" }
+    { game: "MLBB", ign: "MT.Kael", name: "J. Mendoza (BSIT)", role: "Jungler", main: "Ling / Fanny / Hayabusa", winrate: "71.4%", photo: "imagess/player-portrait.jpg" },
+    { game: "MLBB", ign: "MT.Vex", name: "R. Villareal (BSCE)", role: "Mid Laner", main: "Valentina / Pharsa / Yve", winrate: "68.9%", photo: "imagess/player-portrait.jpg" },
+    { game: "MLBB", ign: "MT.Aegis", name: "M. Dizon (BSCS)", role: "Roamer", main: "Khufra / Tigreal / Minotaur", winrate: "70.2%", photo: "imagess/player-portrait.jpg" },
+    { game: "MLBB", ign: "MT.Sol", name: "A. Reyes (BSA)", role: "Gold Laner", main: "Beatrix / Claude / Harith", winrate: "69.5%", photo: "imagess/player-portrait.jpg" },
+    { game: "Valorant", ign: "MT.Zed", name: "C. Navarro (BSME)", role: "Duelist", main: "Jett / Raze / Iso", winrate: "1.28 KD", photo: "imagess/player-portrait.jpg" },
+    { game: "Valorant", ign: "MT.Echo", name: "L. Bautista (BSED)", role: "Controller", main: "Omen / Clove / Brimstone", winrate: "1.14 KD", photo: "imagess/player-portrait.jpg" },
+    { game: "CODM", ign: "MT.Raptor", name: "D. Alcantara (BSIT)", role: "Slayer / SMG", main: "QQ9 / Switchblade X9", winrate: "1.42 KD", photo: "imagess/player-portrait.jpg" },
+    { game: "LoL", ign: "MT.Peak", name: "K. Soriano (BSBio)", role: "Top Laner", main: "Aatrox / K'Sante / Renekton", winrate: "66.0%", photo: "imagess/player-portrait.jpg" }
 ];
 
 function openModule(moduleKey) {
@@ -156,16 +156,21 @@ function renderRosterCards(filterGame) {
     const container = document.getElementById("rosterGridContainer");
     if (!container) return;
     const filtered = filterGame === "ALL" ? varsityRoster : varsityRoster.filter(p => p.game === filterGame);
-    container.innerHTML = filtered.map(p => `
+    container.innerHTML = filtered.map(p => {
+        const initials = p.ign.replace("MT.", "").substring(0, 2).toUpperCase();
+        return `
         <div class="player-card">
-            <div class="player-avatar">${p.ign.replace("MT.", "").substring(0, 2).toUpperCase()}</div>
+            <div class="player-avatar">
+                <img src="${p.photo}" alt="${p.ign} profile" onerror="this.remove(); this.parentElement.textContent='${initials}';">
+            </div>
             <div>
                 <span class="module-tag">${p.game} • ${p.role}</span>
                 <h4 style="color:#e5b52e; margin:4px 0;">${p.ign}</h4>
                 <p style="font-size:12px;">${p.name} — Mains: ${p.main} (${p.winrate})</p>
             </div>
         </div>
-    `).join("");
+    `;
+    }).join("");
 }
 
 function filterRoster(game, btn) {
