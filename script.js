@@ -27,7 +27,7 @@ function openModule(moduleKey) {
                     <span class="viewer-count">1,248 Watching</span>
                 </div>
                 <video class="live-video-player" autoplay muted loop playsinline controls poster="imagess/team-huddle.jpg">
-                    <source src="videos/video_1.mp4" type="video/mp4">
+                    <source src="imagess/live.mp4" type="video/mp4">
                     Your browser does not support HTML5 video.
                 </video>
             </div>
