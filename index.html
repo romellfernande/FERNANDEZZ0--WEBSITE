@@ -215,56 +215,41 @@
 </section>
 
 <!-- JOIN THE TITANS SECTION -->
+<!-- JOIN THE TITANS SECTION (KEEP ONLY ONE COPY) -->
 <section class="join" id="join">
-
     <div class="join-content">
-
         <p>READY TO COMPETE?</p>
-
         <h2>JOIN THE TITANS</h2>
-
         <p>
             Become part of a community that values teamwork,
             discipline, and competitive excellence.
         </p>
-
-        <a href="#about" class="hero-button">
-            LEARN MORE
-        </a>
-
+        <button class="hero-button" onclick="openModule('tryout-portal')">
+            JOIN TRYOUTS NOW
+        </button>
     </div>
-
-</section><!-- JOIN THE TITANS SECTION -->
-<section class="join" id="join">
-
-    <div class="join-content">
-
-        <p>READY TO COMPETE?</p>
-
-        <h2>JOIN THE TITANS</h2>
-
-        <p>
-            Become part of a community that values teamwork,
-            discipline, and competitive excellence.
-        </p>
-
-        <a href="#about" class="hero-button">
-            LEARN MORE
-        </a>
-
-    </div>
-
 </section>
-    
-     <footer>
-        <h2>MUSUAN TITANS ESPORTS GUILD</h2>
-        <p>Central Mindanao University</p>
-        <p class="copyright">
-            &copy; 2026 Musuan Titans Esports Guild. All Rights Reserved.
-        </p>
-    </footer>
 
+<footer>
+    <h2>MUSUAN TITANS ESPORTS GUILD</h2>
+    <p>Central Mindanao University</p>
+    <p class="copyright">
+        &copy; 2026 Musuan Titans Esports Guild. All Rights Reserved.
+    </p>
+</footer>
 
+<!-- PASTE THIS MODAL & SCRIPT RIGHT BEFORE </body> -->
+<div id="moduleModal" class="modal-overlay" onclick="closeModalOnOutside(event)">
+    <div class="modal-box">
+        <div class="modal-header">
+            <span id="modalSubtitle" class="modal-subtitle">MODULE</span>
+            <button class="modal-close" onclick="closeModal()">&times;</button>
+        </div>
+        <h2 id="modalTitle" class="modal-title">Module Title</h2>
+        <div id="modalBody" class="modal-body"></div>
+    </div>
+</div>
 
+<script src="script.js"></script>
 </body>
 </html>
