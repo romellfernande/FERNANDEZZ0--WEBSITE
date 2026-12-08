@@ -538,7 +538,7 @@ header { z-index: 900; }
 
 .ticker-text {
     display: flex;
-    gap: 14px;
+       gap: 14px;
     color: #c5ccda;
     overflow: hidden;
     white-space: nowrap;

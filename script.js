@@ -4,14 +4,14 @@ const modalSubtitle = document.getElementById("modalSubtitle");
 const modalBody = document.getElementById("modalBody");
 
 const varsityRoster = [
-    { game: "MLBB", ign: "MT.Kael", name: "J. Mendoza (BSIT)", role: "Jungler", main: "Ling / Fanny / Hayabusa", winrate: "71.4%", photo: "imagess/player-portrait.jpg" },
-    { game: "MLBB", ign: "MT.Vex", name: "R. Villareal (BSCE)", role: "Mid Laner", main: "Valentina / Pharsa / Yve", winrate: "68.9%", photo: "imagess/player-portrait.jpg" },
-    { game: "MLBB", ign: "MT.Aegis", name: "M. Dizon (BSCS)", role: "Roamer", main: "Khufra / Tigreal / Minotaur", winrate: "70.2%", photo: "imagess/player-portrait.jpg" },
-    { game: "MLBB", ign: "MT.Sol", name: "A. Reyes (BSA)", role: "Gold Laner", main: "Beatrix / Claude / Harith", winrate: "69.5%", photo: "imagess/player-portrait.jpg" },
-    { game: "Valorant", ign: "MT.Zed", name: "C. Navarro (BSME)", role: "Duelist", main: "Jett / Raze / Iso", winrate: "1.28 KD", photo: "imagess/player-portrait.jpg" },
-    { game: "Valorant", ign: "MT.Echo", name: "L. Bautista (BSED)", role: "Controller", main: "Omen / Clove / Brimstone", winrate: "1.14 KD", photo: "imagess/player-portrait.jpg" },
-    { game: "CODM", ign: "MT.Raptor", name: "D. Alcantara (BSIT)", role: "Slayer / SMG", main: "QQ9 / Switchblade X9", winrate: "1.42 KD", photo: "imagess/player-portrait.jpg" },
-    { game: "LoL", ign: "MT.Peak", name: "K. Soriano (BSBio)", role: "Top Laner", main: "Aatrox / K'Sante / Renekton", winrate: "66.0%", photo: "imagess/player-portrait.jpg" }
+    { game: "MLBB", ign: "MT.Bobet", name: "J. Lapuos (BSFM)", role: "Mid laner", main: "Nana / Zhask / odette", winrate: "71.4%", photo: "imagess/p3.jpeg" },
+    { game: "MLBB", ign: "MT.Rene", name: "P. Marcon (BSCE)", role: "Jungler", main: "Balmond / Alucard / Zilong", winrate: "68.9%", photo: "imagess/p4.jpeg" },
+    { game: "MLBB", ign: "MT.Asteria", name: "M. Palermo (BSFM)", role: "Roamer", main: "Kaja / Marcel / Minotaur", winrate: "70.2%", photo: "imagess/p2.jpeg" },
+    { game: "MLBB", ign: "MT.Angelyn", name: "A. Reyes (BSA)", role: "Gold Laner", main: "Beatrix / Claude / Harith", winrate: "69.5%", photo: "imagess/p1.jpeg" },
+    { game: "MLBB", ign: "MT.Izz Kyut", name: "C. Jenky (BSME)", role: "Mid laner", main: "selena / Kagura / Lunox", winrate: "99.9%", photo: "imagess/D1.jpeg" },
+    { game: "MLBB", ign: "MT.Vegeta", name: "L. Bautista (BSED)", role: "Controller", main: "Omen / Clove / Brimstone", winrate: "1.14 KD", photo: "imagess/D2.jpeg" },
+    { game: "CODM", ign: "MT.Raptor", name: "D. Alcantara (BSIT)", role: "Slayer / SMG", main: "QQ9 / Switchblade X9", winrate: "1.42 KD", photo: "imagess/D3.jpeg" },
+    { game: "LoL", ign: "MT.Peak", name: "K. Soriano (BSBio)", role: "Top Laner", main: "Aatrox / K'Sante / Renekton", winrate: "66.0%", photo: "imagess/download (4).jpg" }
 ];
 
 function openModule(moduleKey) {
