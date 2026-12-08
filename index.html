@@ -34,6 +34,16 @@
             </ul>
         </nav>
     </header>
+    <!-- LIVE MATCH TICKER BAR -->
+    <div class="live-ticker">
+        <span class="ticker-badge"><span class="pulse-dot"></span> LIVE MATCH DAY</span>
+        <div class="ticker-text">
+            <span>CMU TITANS vs. MSU-IIT APEX (MLBB Semi-Finals) — LIVE NOW</span>
+            <span>&bull;</span>
+            <span>VALORANT VARSITY TRYOUTS OPEN UNTIL DEC 15</span>
+        </div>
+        <button class="ticker-btn" onclick="openModule('live-hub')">WATCH STREAM</button>
+    </div>
       <section class="hero" id="home">
         <div class="hero-content">
             <p class="welcome">WELCOME TO</p>
@@ -44,7 +54,7 @@
                 Representing Central Mindanao University through esports.
             </p>
 
-            <a href="#abogut" class="hero-button">APPLY</a>
+            <a href="#about" class="hero-button">EXPLORE MORE</a>
         </div>
     </section>
 
@@ -54,115 +64,122 @@
             <h2>ABOUT THE TITANS</h2>
         </div>
 
-        <div class="about-content">
-            <p>
-                The Musuan Titans Esports Guild is a university esports
-                organization dedicated to bringing together passionate
-                student gamers of Central Mindanao University.
-            </p>
-
-            <p>
-                Through teamwork, discipline, and competitive excellence,
-                the guild aims to develop student talent and represent
-                the university in esports competitions.
-            </p>
-        </div>
-    </section>
-
-      <section class="objectives" id="objectives">
-        <div class="section-heading">
-            <p>OUR PURPOSE</p>
-            <h2>CORE SITE OBJECTIVES</h2>
-        </div>
-
         <div class="objective-container">
-            <div class="objective-card">
+            <div class="objective-card interactive-card" onclick="openModule('tryout-portal')">
+                <div class="card-top-badge">INTERACTIVE PORTAL</div>
                 <h3>01. Automated Registrations</h3>
                 <p>
                     Provide a standardized process for student tryouts
                     and tournament sign-ups.
                 </p>
+                <span class="card-action-link">Open Registration Form &rarr;</span>
             </div>
 
-            <div class="objective-card">
+            <div class="objective-card interactive-card featured-live-card" onclick="openModule('live-hub')">
+                <div class="card-top-badge live-pill"><span class="pulse-dot"></span> LIVE BROADCAST</div>
                 <h3>02. Live Event Hub</h3>
                 <p>
                     Give students access to match schedules, stream
                     links, and tournament brackets.
                 </p>
+                <span class="card-action-link">Watch Live Broadcast &rarr;</span>
             </div>
 
-            <div class="objective-card">
+            <div class="objective-card interactive-card" onclick="openModule('visibility-portal')">
+                <div class="card-top-badge">OFFICIAL PROFILE</div>
                 <h3>03. Institutional Visibility</h3>
                 <p>
                     Establish a professional digital presence for
                     sponsors and university administration.
                 </p>
+                <span class="card-action-link">View Guild Credentials &rarr;</span>
             </div>
-        </div>
-    </section>
-     <section class="features" id="features">
-        <div class="section-heading">
-            <p>WHAT TO EXPECT</p>
-            <h2>WEBSITE FEATURES</h2>
         </div>
 
         <div class="feature-container">
-
-            <div class="feature-card">
+            <div class="feature-card interactive-card" onclick="openModule('bracket-module')">
                 <div class="feature-number">01</div>
                 <h3>Tournament Bracket & Schedule</h3>
-                <p>
-                    A preview of upcoming matches, tournament schedules,
-                    brackets, and streaming information.
-                </p>
+                <p>A preview of upcoming matches, tournament schedules, brackets, and streaming information.</p>
+                <span class="card-action-link">View Brackets &amp; Schedule &rarr;</span>
             </div>
 
-            <div class="feature-card">
+            <div class="feature-card interactive-card" onclick="openModule('tryout-portal')">
                 <div class="feature-number">02</div>
                 <h3>Player Tryout & Registration</h3>
-                <p>
-                    A dedicated section for students interested in
-                    joining the guild and participating in tryouts.
-                </p>
+                <p>A dedicated section for students interested in joining the guild and participating in tryouts.</p>
+                <span class="card-action-link">Register for Tryouts &rarr;</span>
             </div>
 
-            <div class="feature-card">
+            <div class="feature-card interactive-card" onclick="openModule('roster-module')">
                 <div class="feature-number">03</div>
                 <h3>Varsity Roster Showcase</h3>
-                <p>
-                    A space to introduce the official esports teams
-                    and their student players.
-                </p>
+                <p>A space to introduce the official esports teams and their student players.</p>
+                <span class="card-action-link">Inspect Varsity Rosters &rarr;</span>
             </div>
 
-            <div class="feature-card">
+            <div class="feature-card interactive-card" onclick="openModule('gallery-module')">
                 <div class="feature-number">04</div>
                 <h3>Media & Victory Gallery</h3>
-                <p>
-                    A future collection of tournament highlights,
-                    event photos, and guild achievements.
-                </p>
+                <p>A future collection of tournament highlights, event photos, and guild achievements.</p>
+                <span class="card-action-link">Open Victory Archive &rarr;</span>
             </div>
 
-            <div class="feature-card">
+            <div class="feature-card interactive-card" onclick="openModule('news-module')">
                 <div class="feature-number">05</div>
                 <h3>News & Announcement Board</h3>
-                <p>
-                    A section for important updates, tournament
-                    announcements, and guild news.
-                </p>
+                <p>A section for important updates, tournament announcements, and guild news.</p>
+                <span class="card-action-link">Read Announcements &rarr;</span>
             </div>
 
-            <div class="feature-card">
+            <div class="feature-card interactive-card" onclick="openModule('sponsor-module')">
                 <div class="feature-number">06</div>
                 <h3>Sponsor & Contact Portal</h3>
-                <p>
-                    A dedicated space for sponsorship opportunities,
-                    partnerships, and inquiries.
-                </p>
+                <p>A dedicated space for sponsorship opportunities, partnerships, and inquiries.</p>
+                <span class="card-action-link">Send Official Inquiry &rarr;</span>
+            </div>
+        </div><div class="feature-container">
+            <div class="feature-card interactive-card" onclick="openModule('bracket-module')">
+                <div class="feature-number">01</div>
+                <h3>Tournament Bracket & Schedule</h3>
+                <p>A preview of upcoming matches, tournament schedules, brackets, and streaming information.</p>
+                <span class="card-action-link">View Brackets &amp; Schedule &rarr;</span>
             </div>
 
+            <div class="feature-card interactive-card" onclick="openModule('tryout-portal')">
+                <div class="feature-number">02</div>
+                <h3>Player Tryout & Registration</h3>
+                <p>A dedicated section for students interested in joining the guild and participating in tryouts.</p>
+                <span class="card-action-link">Register for Tryouts &rarr;</span>
+            </div>
+
+            <div class="feature-card interactive-card" onclick="openModule('roster-module')">
+                <div class="feature-number">03</div>
+                <h3>Varsity Roster Showcase</h3>
+                <p>A space to introduce the official esports teams and their student players.</p>
+                <span class="card-action-link">Inspect Varsity Rosters &rarr;</span>
+            </div>
+
+            <div class="feature-card interactive-card" onclick="openModule('gallery-module')">
+                <div class="feature-number">04</div>
+                <h3>Media & Victory Gallery</h3>
+                <p>A future collection of tournament highlights, event photos, and guild achievements.</p>
+                <span class="card-action-link">Open Victory Archive &rarr;</span>
+            </div>
+
+            <div class="feature-card interactive-card" onclick="openModule('news-module')">
+                <div class="feature-number">05</div>
+                <h3>News & Announcement Board</h3>
+                <p>A section for important updates, tournament announcements, and guild news.</p>
+                <span class="card-action-link">Read Announcements &rarr;</span>
+            </div>
+
+            <div class="feature-card interactive-card" onclick="openModule('sponsor-module')">
+                <div class="feature-number">06</div>
+                <h3>Sponsor & Contact Portal</h3>
+                <p>A dedicated space for sponsorship opportunities, partnerships, and inquiries.</p>
+                <span class="card-action-link">Send Official Inquiry &rarr;</span>
+            </div>
         </div>
     </section>
     <!-- TEAM GALLERY SECTION -->
