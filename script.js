@@ -119,9 +119,15 @@ function openModule(moduleKey) {
         modalTitle.textContent = "Media & Victory Gallery";
         modalBody.innerHTML = `
             <div class="gallery-container" style="grid-template-columns: repeat(3, 1fr); gap:12px;">
-                <div class="gallery-card"><img src="imagess/guild-team-photo.jpg" style="height:140px;"><h3>2026 Lineup</h3></div>
-                <div class="gallery-card"><img src="imagess/team-huddle.jpg" style="height:140px;"><h3>LAN Huddle</h3></div>
-                <div class="gallery-card"><img src="imagess/champions-women.jpg" style="height:140px;"><h3>Champions</h3></div>
+                <div class="gallery-card"><img src="imagess/guild-team-photo.jpg" style="height:200px;"><h3>2026 Lineup</h3></div>
+<div class="gallery-card"><img src="imagess/team-huddle.jpg" style="height:200px;"><h3>LAN Huddle</h3></div>
+<div class="gallery-card"><img src="imagess/final-match-champions.jpg" style="height:200px;"><h3>Champions</h3></div>
+<div class="gallery-card"><img src="imagess/player-profiles.jpg" style="height:200px;"><h3>Player Profiles</h3></div>
+<div class="gallery-card"><img src="imagess/team-green-banner.jpg" style="height:200px;"><h3>CMU Calayo Lineup</h3></div>
+<div class="gallery-card"><img src="imagess/team-practice.jpg" style="height:200px;"><h3>Team Practice</h3></div>
+<div class="gallery-card"><img src="imagess/team-roster-blue.jpg" style="height:200px;"><h3>MLBB Squad</h3></div>
+<div class="gallery-card"><img src="imagess/jenky.jpeg" style="height:200px;"><h3>Neo X Babaylan</h3></div>
+<div class="gallery-card"><img src="imagess/champions-women.jpg" style="height:200px;"><h3>Women's Champions</h3></div>
             </div>
         `;
     }
