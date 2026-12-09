@@ -85,15 +85,35 @@ function openModule(moduleKey) {
 
     else if (moduleKey === "bracket-module") {
         modalSubtitle.textContent = "MODULE 01 • TOURNAMENT TRACKER";
-        modalTitle.textContent = "Tournament Bracket & Match Schedule";
+        modalTitle.textContent = "Upcoming Tournament Schedule & Brackets";
         modalBody.innerHTML = `
             <div class="bracket-match">
-                <div><span class="module-tag">LIVE NOW • MLBB</span><h4>Musuan Titans vs. MSU-IIT Apex</h4></div>
+                <div>
+                    <span class="module-tag">DEC 9, 2026 • 2:00 PM PHT • MLBB SEMI-FINALS</span>
+                    <h4>Musuan Titans vs. MSU-IIT Apex</h4>
+                </div>
                 <button class="ticker-btn" onclick="openModule('live-hub')">WATCH STREAM</button>
             </div>
             <div class="bracket-match">
-                <div><span class="module-tag">DEC 12, 2026 • VALORANT</span><h4>Musuan Titans vs. Xavier Ateneo</h4></div>
+                <div>
+                    <span class="module-tag">DEC 12, 2026 • 6:30 PM PHT • VALORANT</span>
+                    <h4>Musuan Titans vs. Xavier Ateneo</h4>
+                </div>
                 <span class="module-tag">UPCOMING</span>
+            </div>
+            <div class="bracket-match">
+                <div>
+                    <span class="module-tag">DEC 15, 2026 • 4:00 PM PHT • CODM</span>
+                    <h4>Musuan Titans vs. Bukidnon State U</h4>
+                </div>
+                <span class="module-tag">UPCOMING</span>
+            </div>
+            <div class="bracket-match">
+                <div>
+                    <span class="module-tag">DEC 18, 2026 • 1:00 PM PHT • LOL</span>
+                    <h4>National Collegiate Qualifiers — Round 1</h4>
+                </div>
+                <span class="module-tag">QUALIFIERS</span>
             </div>
         `;
     }
@@ -202,3 +222,50 @@ function closeModal() {
 function closeModalOnOutside(e) {
     if (e.target === modal) closeModal();
 }
+
+const titanSpotlights = {
+    united: {
+        subtitle: "COMMUNITY SPOTLIGHT • 01",
+        title: "United as Titans — Official Guild Lineup",
+        image: "imagess/guild-team-photo.jpg",
+        description: "Representing Central Mindanao University across MLBB, Valorant, CODM, and League of Legends with student-athletes committed to academic and competitive excellence.",
+        stat: "4 Active Varsity Divisions • 25+ Student Athletes",
+        actionText: "VIEW VARSITY ROSTER",
+        actionModule: "roster-module"
+    },
+    competition: {
+        subtitle: "COMMUNITY SPOTLIGHT • 02",
+        title: "Driven by Competition — Championship Record",
+        image: "imagess/final-match-champions.jpg",
+        description: "From regional university showdowns to national collegiate qualifiers, the Titans bring disciplined drafting, comms, and clutch execution to every stage.",
+        stat: "71.4% Season Win Rate • Semi-Finalists",
+        actionText: "VIEW TOURNAMENT SCHEDULE",
+        actionModule: "bracket-module"
+    },
+    teamwork: {
+        subtitle: "COMMUNITY SPOTLIGHT • 03",
+        title: "Built on Teamwork — Training & Tryouts",
+        image: "imagess/team-huddle.jpg",
+        description: "Weekly scrimmages, VOD reviews, and peer coaching help new CMU recruits grow into tournament-ready varsity starters.",
+        stat: "Tryouts Open Until Dec 15, 2026",
+        actionText: "JOIN TRYOUTS NOW",
+        actionModule: "tryout-portal"
+    }
+};
+
+function openTitanSpotlight(key) {
+    const item = titanSpotlights[key];
+    if (!item) return;
+    modal.classList.add("active");
+    modalSubtitle.textContent = item.subtitle;
+    modalTitle.textContent = item.title;
+    modalBody.innerHTML = `
+        <img src="${item.image}" alt="${item.title}" style="width:100%; height:260px; object-fit:cover; border-radius:6px; border:1px solid #263750; margin-bottom:14px;">
+        <div class="news-item">
+            <span class="module-tag">${item.stat}</span>
+            <p style="color:#c5ccda; font-size:14px; line-height:1.7; margin-top:8px;">${item.description}</p>
+        </div>
+        <button class="hero-button" onclick="openModule('${item.actionModule}')">${item.actionText}</button>
+    `;
+}
+```[cite: 3]
