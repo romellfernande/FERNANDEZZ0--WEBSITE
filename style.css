@@ -893,3 +893,42 @@ button.hero-button {
         display: none;
     }
 }
+
+/* [MARKER-START: MOBILE_SAFE_FIXES] */
+html,
+body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+img,
+video {
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 600px) {
+    .gallery-card img {
+        height: 240px;
+    }
+
+    .modal-body .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+    .live-video-player {
+        height: 220px;
+    }
+
+    .modal-box {
+        padding: 18px;
+    }
+
+    .scoreboard-banner {
+        flex-direction: column;
+        gap: 6px;
+        text-align: center;
+    }
+}
+/* [MARKER-END: MOBILE_SAFE_FIXES] */
+
